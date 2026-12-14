@@ -1,0 +1,7 @@
+# Synthetic ABNs that pass the checksum. Made up for fictional bills. Not real businesses.
+# Checked on 26-11-2026 at abr.business.gov.au/ABN/View: each one shows "No record found".
+# Recheck them on the ABR before reuse. ABNs are issued over time, so a free one can be taken later.
+99000002861
+99000000032
+99000002893
+99000000096
